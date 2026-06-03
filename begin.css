@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Cause:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Aldrich', sans-serif;
+}
+
+body{
+    background-color: aquamarine;
+    color: black;
+}
+
+p{
+    color: red;
+    font-size: 24px;
+}
+
+.login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    min-height: 100vh;
+}
+
+.login-header{
+    color: lightgreen;
+    font-size: 36px;
+}
+
+.box{
+    background-color: lightblue;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+.login{
+    background-color: lightskyblue;
+    color: lightgreen;
+    padding: 20px 25px;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.start{
+    background-color: lightgreen;
+    color: black;
+    padding: 25px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    text-decoration: none;
+}
+
+.password{
+    background-color: lightblue;
+    color: lightslategray;
+    padding: 25px 30px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+
+.username{
+    background-color: lightsteelblue;
+    color: lightgreen;
+    padding: 20px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    text-decoration: none;
+}
+
+.btn{
+    background-color: lightseagreen;
+    color: black;
+    padding: 20px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    text-decoration: none;
+}
+
+.login:hover{
+    transform: scale(1.05);
+    background-color: lightpink;
+}
+
+.start:hover{
+    transform: scale(1.05);
+    background-color: lightpink;
+}
+
+.username:hover{
+    transform: scale(1.05);
+    background-color: lightpink;
+}
+
+.password:hover{
+    transform: scale(1.05);
+    background-color: lightpink;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    background-color: lightpink;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    background-color: lightpink;
+}
+
+.login:active{
+    transform: scale(0.98);
+    transition-duration: 0.07s;
+}
+
+.start:active{
+    transform: scale(0.98);
+    transition-duration: 0.07s;
+}
+
+.username:active{
+    transform: scale(0.98);
+    transition-duration: 0.07s;
+}
+
+.password:active{
+    transform: scale(0.98);
+    transition-duration: 0.07s;
+}
+
+.btn:active{
+    transform: scale(0.98);
+    transition-duration: 0.08s;
+}
